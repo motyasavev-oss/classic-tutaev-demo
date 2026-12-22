@@ -4,7 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>BARBERSHOP CLASSIC — Тутаев</title>
-  <meta name="description" content="BARBERSHOP CLASSIC в Тутаев (ул. Пролетарская, 3 (2 этаж, каб. 10)). Барбершоп: классические стрижки, борода, авторские воски." />
+  <meta name="description" content="BARBERSHOP CLASSIC в Тутаеве (ул. Пролетарская, 3 (2 этаж, каб. 10)). Барбершоп: классические стрижки, борода, авторские воски." />
+  <meta property="og:title" content="BARBERSHOP CLASSIC — Тутаев" />
+  <meta property="og:description" content="BARBERSHOP CLASSIC в Тутаеве (ул. Пролетарская, 3 (2 этаж, каб. 10)). Барбершоп: классические стрижки, борода, авторские воски." />
+  <meta property="og:image" content="https://motyasavev-oss.github.io/classic-tutaev-demo/assets/p-01.jpg" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8964e'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2314100b'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -84,6 +87,8 @@
       .actions .btn { width:100%; }
       .gallery { grid-template-columns:1fr; }
     }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
   </style>
 </head>
 <body>
@@ -103,7 +108,7 @@
     <div class="hero">
       <div class="wrap hero-grid">
         <div>
-          <h1>Классические стрижки и борода в Тутаеве</h1>
+          <h1>Классические стрижки и борода в Тутаевее</h1>
           <p>Точные линии, подбор формы и свои авторские воски для бороды и усов. Спокойная мужская атмосфера на Пролетарской, 3.</p>
           <div class="actions">
             <a class="btn btn-accent" href="https://dikidi.net/1331076" target="_blank" rel="noopener">Онлайн-запись Dikidi</a>
@@ -123,7 +128,7 @@
     <section id="services">
       <div class="wrap">
         <h2>Услуги и стоимость</h2>
-        <p class="sub">Точную сумму мастер называет заранее — до начала работ.</p>
+        <p class="sub">Запись на удобное время без очередей — всё аккуратно и по делу.</p>
         <div class="srv-list"><div class="srv-row"><div><h3>Мужская стрижка</h3><p>Классика и современные формы с аккуратной проработкой деталей.</p></div><strong>по записи</strong></div>
 <div class="srv-row"><div><h3>Оформление бороды и усов</h3><p>Подбор формы под лицо, ровный контур и советы по уходу.</p></div><strong>по записи</strong></div>
 <div class="srv-row"><div><h3>Авторские воски</h3><p>Собственные средства для укладки бороды и усов прямо в студии.</p></div><strong>в наличии</strong></div></div>
@@ -153,7 +158,7 @@
     <section id="contacts">
       <div class="wrap contacts">
         <div class="clist">
-          <h2>Контакты в Тутаев</h2>
+          <h2>Контакты в Тутаеве</h2>
           <div><small>Адрес</small><span>ул. Пролетарская, 3 (2 этаж, каб. 10)</span></div>
           <div><small>Телефон</small><span><a href="tel:+79108246159">+7 (910) 824-61-59</a></span></div>
           <div><small>Режим работы</small><span>По записи</span></div>
@@ -172,7 +177,7 @@
     <a class="btn btn-accent" href="https://vk.com/classik.tutaev" target="_blank" rel="noopener">ВКонтакте</a>
   </div>
   
-  <div class="lb" id="lb"><button id="lbClose" aria-label="Закрыть">✕</button><img id="lbImg" src="" alt="" /></div>
+  <div class="lb" id="lb"><button id="lbClose" aria-label="Закрыть">✕</button><img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="Просмотр фото" /></div>
   <script>
     const lb=document.getElementById('lb'),im=document.getElementById('lbImg');
     document.querySelectorAll('[data-lb]').forEach(el=>el.addEventListener('click',()=>{im.src=el.dataset.lb;lb.classList.add('is-open');document.body.style.overflow='hidden';}));
